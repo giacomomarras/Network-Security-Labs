@@ -1,0 +1,7 @@
+Recovered from capture-5.pcap:
+  Challenge handle:    0x0034
+  Counter handle:      0x003c
+  Command handle:      0x0037
+  Status handle:       0x0039
+  XOR key:             ca ca 85 f9 fb 61
+  CRC mask:            0x538F5CDB

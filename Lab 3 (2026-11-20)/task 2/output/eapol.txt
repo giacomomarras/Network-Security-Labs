@@ -1,0 +1,11 @@
+frame.number,wlan.sa,wlan.da,eapol.keydes.replay_counter,wlan_rsna_eapol.keydes.msgnr,wlan_rsna_eapol.keydes.key_info,wlan_rsna_eapol.keydes.key_info.install,wlan_rsna_eapol.keydes.key_info.key_ack,wlan_rsna_eapol.keydes.key_info.key_mic,wlan_rsna_eapol.keydes.key_info.secure
+32,00:1a:1e:6d:ef:9b,8c:85:90:6d:80:57,1,1,0x008a,False,True,False,False
+33,8c:85:90:6d:80:57,00:1a:1e:6d:ef:9b,1,2,0x010a,False,False,True,False
+34,00:1a:1e:6d:ef:9b,8c:85:90:6d:80:57,2,3,0x13ca,True,True,True,True
+35,8c:85:90:6d:80:57,00:1a:1e:6d:ef:9b,2,4,0x030a,False,False,True,True
+194,00:1a:1e:6d:ef:9b,3c:22:fb:22:e8:cb,1,1,0x008a,False,True,False,False
+195,3c:22:fb:22:e8:cb,00:1a:1e:6d:ef:9b,1,2,0x010a,False,False,True,False
+196,00:1a:1e:6d:ef:9b,3c:22:fb:22:e8:cb,2,3,0x13ca,True,True,True,True
+197,3c:22:fb:22:e8:cb,00:1a:1e:6d:ef:9b,2,4,0x030a,False,False,True,True
+364,00:1a:1e:6d:ef:9b,8c:85:90:6d:80:57,3,3,0x13ca,True,True,True,True
+365,8c:85:90:6d:80:57,00:1a:1e:6d:ef:9b,3,4,0x030a,False,False,True,True

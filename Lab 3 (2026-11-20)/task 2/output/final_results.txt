@@ -1,0 +1,14 @@
+Known plaintext source: frame 206
+Transmitter: 8c:85:90:6d:80:57, TID: 0, PN: 16, Key ID: 0
+Candidate frame: 455
+Encrypted data length: 237
+Candidate plaintext length: 181
+Saved to: output\decrypted_frame_455.bin
+Preview:
+POST /login HTTP/1.1
+Host: intranet.acme.test
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 62
+
+user=m.rossi&password=netsec{07fe98579a43d845136a7995a309ce35}
+------------------------------------------------------------
